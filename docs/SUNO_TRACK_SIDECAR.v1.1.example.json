@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.1",
+  "id": null,
+  "title": null,
+  "sunoUrl": null,
+  "artist": "Iyari Gomez",
+  "recordLabel": "BlackMamba RECORDS",
+  "genre": null,
+  "style": null,
+  "tags": "",
+  "lyrics": null,
+  "instrumental": null,
+  "metadataStatus": "pending",
+  "coverStatus": "pending",
+  "coverPath": null,
+  "coverAspectRatio": "1:1",
+  "coverInspirationUrl": null,
+  "coverPrompt": null,
+  "coverText": [
+    "Iyari Gomez",
+    "BlackMamba RECORDS"
+  ],
+  "soundcloudSharing": "private",
+  "editorial": {
+    "language": null,
+    "durationSeconds": null,
+    "bpm": null,
+    "key": null,
+    "createdAt": null,
+    "releaseDate": null,
+    "description": null,
+    "writers": null,
+    "producers": null,
+    "credits": null,
+    "explicit": null,
+    "commercialRights": null,
+    "isrc": null,
+    "seriesId": null,
+    "wavSha256": null,
+    "panorama": {
+      "path": null,
+      "aspectRatio": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "status": "pending"
+    }
+  }
+}
